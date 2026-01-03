@@ -1,0 +1,445 @@
+{
+	"info": {
+		"_postman_id": "1a64b859-0c24-4aa4-9d09-b7c918ba7d0d",
+		"name": "Internship",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "48505551",
+		"_collection_link": "https://lively-star-1151493.postman.co/workspace/Postman-API-Fundamentals-Studen~3d84c6ac-5dc5-4492-bb53-0966c824403e/collection/48505551-1a64b859-0c24-4aa4-9d09-b7c918ba7d0d?action=share&source=collection_link&creator=48505551"
+	},
+	"item": [
+		{
+			"name": "http://localhost:5000/api/v1/auth/login",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"email\": \"arpit@test.com\",\r\n  \"password\": \"123456\"\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5000/api/v1/auth/login",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"v1",
+						"auth",
+						"login"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:5000/api/v1/tasks",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5NTZjOTRhZjFlYzVmNGIyYjFkOGEyZCIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzY3Mjk2Mzk4LCJleHAiOjE3NjczODI3OTh9.q9rQy6hJ1nwFwv-bltpw09sqIPuajtqHHuyxurv_S60",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"title\": \"My first task\"\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5000/api/v1/tasks",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"v1",
+						"tasks"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:5000/api/v1/auth/login",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"email\": \"arpit@test.com\",\r\n  \"password\": \"123456\"\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5000/api/v1/auth/login",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"v1",
+						"auth",
+						"login"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:5000/api/v1/auth/login",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5NTZjOTRhZjFlYzVmNGIyYjFkOGEyZCIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzY3NDUzMTI1LCJleHAiOjE3Njc1Mzk1MjV9.vP0Ax5V28YU_LUA19V5WqzYcyHFgjUPLg0yJJYQzv6k",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"title\": \"My first task\"\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5000/api/v1/auth/login",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"v1",
+						"auth",
+						"login"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:5000/api/v1/tasks?Authorization=Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5NTZjOTRhZjFlYzVmNGIyYjFkOGEyZCIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzY3NDUzMTI1LCJleHAiOjE3Njc1Mzk1MjV9.vP0Ax5V28YU_LUA19V5WqzYcyHFgjUPLg0yJJYQzv6k",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5NTZjOTRhZjFlYzVmNGIyYjFkOGEyZCIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzY3Mjk2Mzk4LCJleHAiOjE3NjczODI3OTh9.q9rQy6hJ1nwFwv-bltpw09sqIPuajtqHHuyxurv_S60",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"title\": \"My first task\"\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5000/api/v1/tasks?Authorization=Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5NTZjOTRhZjFlYzVmNGIyYjFkOGEyZCIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzY3NDUzMTI1LCJleHAiOjE3Njc1Mzk1MjV9.vP0Ax5V28YU_LUA19V5WqzYcyHFgjUPLg0yJJYQzv6k",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"v1",
+						"tasks"
+					],
+					"query": [
+						{
+							"key": "Authorization",
+							"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5NTZjOTRhZjFlYzVmNGIyYjFkOGEyZCIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzY3NDUzMTI1LCJleHAiOjE3Njc1Mzk1MjV9.vP0Ax5V28YU_LUA19V5WqzYcyHFgjUPLg0yJJYQzv6k"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:5000/api/v1/tasks?Authorization=Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5NTZjOTRhZjFlYzVmNGIyYjFkOGEyZCIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzY3NDUzMTI1LCJleHAiOjE3Njc1Mzk1MjV9.vP0Ax5V28YU_LUA19V5WqzYcyHFgjUPLg0yJJYQzv6k",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5NTZjOTRhZjFlYzVmNGIyYjFkOGEyZCIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzY3Mjk2Mzk4LCJleHAiOjE3NjczODI3OTh9.q9rQy6hJ1nwFwv-bltpw09sqIPuajtqHHuyxurv_S60",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"title\": \"My first task\"\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5000/api/v1/tasks?Authorization=Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5NTZjOTRhZjFlYzVmNGIyYjFkOGEyZCIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzY3NDUzMTI1LCJleHAiOjE3Njc1Mzk1MjV9.vP0Ax5V28YU_LUA19V5WqzYcyHFgjUPLg0yJJYQzv6k",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"v1",
+						"tasks"
+					],
+					"query": [
+						{
+							"key": "Authorization",
+							"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5NTZjOTRhZjFlYzVmNGIyYjFkOGEyZCIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzY3NDUzMTI1LCJleHAiOjE3Njc1Mzk1MjV9.vP0Ax5V28YU_LUA19V5WqzYcyHFgjUPLg0yJJYQzv6k"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:5000/api/v1/auth/login",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"email\": \"arpit@test.com\",\r\n  \"password\": \"123456\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5000/api/v1/auth/login",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"v1",
+						"auth",
+						"login"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:5000/api/v1/tasks?Authorization=Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5NTZjOTRhZjFlYzVmNGIyYjFkOGEyZCIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzY3NDUzMTI1LCJleHAiOjE3Njc1Mzk1MjV9.vP0Ax5V28YU_LUA19V5WqzYcyHFgjUPLg0yJJYQzv6k",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5NTZjOTRhZjFlYzVmNGIyYjFkOGEyZCIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzY3NDU0MzkzLCJleHAiOjE3Njc1NDA3OTN9.KabIV4FGtYuJkoWDaBqoot0NgsYYRoLyqtpG7RH9ahY",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"title\": \"My first task\"\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5000/api/v1/tasks?Authorization=Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5NTZjOTRhZjFlYzVmNGIyYjFkOGEyZCIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzY3NDUzMTI1LCJleHAiOjE3Njc1Mzk1MjV9.vP0Ax5V28YU_LUA19V5WqzYcyHFgjUPLg0yJJYQzv6k",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"v1",
+						"tasks"
+					],
+					"query": [
+						{
+							"key": "Authorization",
+							"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5NTZjOTRhZjFlYzVmNGIyYjFkOGEyZCIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzY3NDUzMTI1LCJleHAiOjE3Njc1Mzk1MjV9.vP0Ax5V28YU_LUA19V5WqzYcyHFgjUPLg0yJJYQzv6k"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:5000/api/v1/tasks",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5NTZjOTRhZjFlYzVmNGIyYjFkOGEyZCIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzY3NDU0MzkzLCJleHAiOjE3Njc1NDA3OTN9.KabIV4FGtYuJkoWDaBqoot0NgsYYRoLyqtpG7RH9ahY",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5000/api/v1/tasks",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"v1",
+						"tasks"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:5000/api/v1/tasks/6956cf72f1ec5f4b2b1d8a30",
+			"request": {
+				"method": "PUT",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5NTZjOTRhZjFlYzVmNGIyYjFkOGEyZCIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzY3NDU0MzkzLCJleHAiOjE3Njc1NDA3OTN9.KabIV4FGtYuJkoWDaBqoot0NgsYYRoLyqtpG7RH9ahY",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"title\": \"My updated task\"\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5000/api/v1/tasks/6956cf72f1ec5f4b2b1d8a30",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"v1",
+						"tasks",
+						"6956cf72f1ec5f4b2b1d8a30"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:5000/api/v1/tasks/6956cf72f1ec5f4b2b1d8a30",
+			"request": {
+				"method": "DELETE",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5NTZjOTRhZjFlYzVmNGIyYjFkOGEyZCIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzY3NDU0MzkzLCJleHAiOjE3Njc1NDA3OTN9.KabIV4FGtYuJkoWDaBqoot0NgsYYRoLyqtpG7RH9ahY",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"message\": \"Task deleted\"\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5000/api/v1/tasks/6956cf72f1ec5f4b2b1d8a30",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"v1",
+						"tasks",
+						"6956cf72f1ec5f4b2b1d8a30"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:5000/api/v1/tasks/admin/all",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5NTZjOTRhZjFlYzVmNGIyYjFkOGEyZCIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzY3NDU0MzkzLCJleHAiOjE3Njc1NDA3OTN9.KabIV4FGtYuJkoWDaBqoot0NgsYYRoLyqtpG7RH9ahY",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "http://localhost:5000/api/v1/tasks/admin/all",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"v1",
+						"tasks",
+						"admin",
+						"all"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
